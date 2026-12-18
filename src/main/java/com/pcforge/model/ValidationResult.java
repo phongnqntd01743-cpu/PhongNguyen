@@ -3,7 +3,7 @@ package com.pcforge.model;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-/** Kết quả validate form: key = tên trường lỗi, value = thông báo lỗi. Rỗng nghĩa là hợp lệ. */
+/** Kết quả validate: key = id ô lỗi trên giao diện (errName, errEmail, errPassword, errConfirm, regMessage). */
 public class ValidationResult {
     private final Map<String, String> errors = new LinkedHashMap<>();
 
